@@ -57,6 +57,20 @@
 
 ---
 
+## Technology Stack (High-Level)
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Web Frontend** | Next.js 14, React 18, TypeScript, Tailwind CSS, Recharts |
+| **Backend & API** | Node.js 20+, Express, TypeScript, Prisma 6, PostgreSQL, Zod, Joi |
+| **Voice, PDF & Messaging** | Edge TTS (Malayalam & English), PDFKit, WhatsApp Integration (`Baileys`), QR Code |
+| **Hardware & Desktop** | C++ (token terminal firmware), C# (Windows desktop monitoring agent) |
+| **Testing & Observability** | Playwright, Supertest, Sentry, Pino / Winston, Docker, GitHub Actions CI |
+
+*(Listed at category level only — internal architecture, schemas, security configurations, and proprietary logic remain private.)*
+
+---
+
 ## Supported Shop Hardware
 
 Works with existing centre equipment: **Windows PCs**, standard office printers (**Canon, Epson, HP, Brother**), any **Smart TV / HDMI monitor**, regular **desk/wall speakers**, and the **H2O 2-Button Offline Token Box**.
